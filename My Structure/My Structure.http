@@ -1,0 +1,6 @@
+@My_Structure_HostAddress = http://localhost:5114
+
+GET {{My_Structure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
